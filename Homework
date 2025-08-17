@@ -1,0 +1,17 @@
+Birthday1 = input("Enter your birthday date: ")
+print("\nHappy Birthday", Birthday1)
+Birthday1=25
+print("\nHappy Birthday", Birthday1)
+
+Birthday2 = input("Enter your birthday date: ")
+print("\nHappy Birthday", Birthday2)
+
+Birthday3 = input("Enter your birthday date: ")
+print("\nHappy Birthday", Birthday3)
+
+Birthday4 = input("Enter your birthday date: ")
+print("\nHappy Birthday", Birthday4)
+
+Birthday5 = input("Enter your birthday date: ")
+print("\nHappy Birthday", Birthday5)
+
